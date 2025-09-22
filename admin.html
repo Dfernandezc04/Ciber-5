@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Panel Administrador</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f4f6f9; padding: 30px; margin: 0; }
+        .container { max-width: 900px; margin: 0 auto; }
+        header { background: #ff4757; color: white; padding: 20px; border-radius: 10px; text-align: center; margin-bottom: 20px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); }
+        h1 { margin: 0; font-size: 2em; }
+        p { text-align: center; color: #555; font-size: 1.1em; }
+        .role-section { background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); margin-bottom: 20px; }
+        .role-section h2 { color: #ff4757; margin-top: 0; }
+        .management-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .management-box { background: #fff0f1; border: 1px solid #ffe6e8; padding: 20px; border-radius: 10px; text-align: center; transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out; }
+        .management-box:hover { transform: translateY(-5px); box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15); }
+        .management-box h3 { color: #ff4757; margin-top: 0; }
+        .management-box p { font-size: 1em; color: #666; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Bienvenido Blas</h1>
+        </header>
+        <p>Tu rol es: Administrador</p>
+        <p>Tus acciones son: gestionar todo el Sistema.</p>
+        
+        <div class="role-section">
+            <h2>Supervisor de la plataforma y gestor de permisos de los usuarios</h2>
+            <div class="management-grid">
+                <div class="management-box">
+                    <h3>Gestionar usuarios y configuraciones</h3>
+                    <p>Gestiona usuarios, permisos y configuraciones de la aplicación.</p>
+                </div>
+                <div class="management-box">
+                    <h3>Asegurar el funcionamiento adecuado</h3>
+                    <p>Asegura que la plataforma cumpla con las políticas de acceso y esté en funcionamiento adecuado.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

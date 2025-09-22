@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Panel Administrador de Sowfare</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f4f6f9; padding: 30px; margin: 0; }
+        .container { max-width: 900px; margin: 0 auto; }
+        header { background: #1e90ff; color: white; padding: 20px; border-radius: 10px; text-align: center; margin-bottom: 20px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); }
+        h1 { margin: 0; font-size: 2em; }
+        p { text-align: center; color: #555; font-size: 1.1em; }
+        .role-section { background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); margin-bottom: 20px; }
+        .role-section h2 { color: #1e90ff; margin-top: 0; }
+        .management-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .management-box { background: #f0f8ff; border: 1px solid #d0e0ff; padding: 20px; border-radius: 10px; text-align: center; transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out; }
+        .management-box:hover { transform: translateY(-5px); box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15); }
+        .management-box h3 { color: #007bff; margin-top: 0; }
+        .management-box p { font-size: 1em; color: #666; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Bienvenido Jose Ramirez</h1>
+        </header>
+        <p>Puedes gestionar toda la base de datos y la página web.</p>
+        
+        <div class="role-section">
+            <h2>Encargado del desarrollo y mantenimiento técnico de la plataforma web</h2>
+            <div class="management-grid">
+                <div class="management-box">
+                    <h3>Crear y Actualizar Plataforma Web</h3>
+                    <p>Gestiona la creación, mantenimiento y actualización de la plataforma web.</p>
+                </div>
+                <div class="management-box">
+                    <h3>Soporte y Actualizaciones del Sistema</h3>
+                    <p>Brinda soporte técnico y realiza las actualizaciones necesarias en el sistema.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
